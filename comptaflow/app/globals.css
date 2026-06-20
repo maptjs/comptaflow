@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --ink:#15233B;
+  --ink-soft:#475372;
+  --ink-faint:#8A93A8;
+  --paper:#ECEEE7;
+  --paper-raised:#F8F8F3;
+  --paper-line:#D7D9CD;
+  --green:#1F5C45;
+  --green-soft:#E4EEE8;
+  --red:#9B2C2C;
+  --red-soft:#F4E6E3;
+  --ochre:#A8762B;
+  --ochre-soft:#F1E8D8;
+  --text:#1B2436;
+}
+[data-theme="dark"]{
+  --ink:#0D1422;
+  --ink-soft:#9AA4B8;
+  --ink-faint:#7C879E;
+  --paper:#101826;
+  --paper-raised:#17223A;
+  --paper-line:#2A3650;
+  --green:#3FA982;
+  --green-soft:#16291F;
+  --red:#D9776B;
+  --red-soft:#2C1A1A;
+  --ochre:#D9AE5F;
+  --ochre-soft:#2A2316;
+  --text:#E7E9E2;
+}
+
+html, body { height: 100%; background: var(--paper); color: var(--text); transition: background .2s ease, color .2s ease; }
+
+.shadow-card {
+  box-shadow: 0 1px 2px rgba(21,35,59,0.06), 0 8px 24px rgba(21,35,59,0.05);
+}
+
+.dashed-line {
+  border-bottom: 1px dashed #D7D9CD;
+}
+
+.stamp-press {
+  animation: stampPress 0.55s cubic-bezier(.2,1.4,.4,1) 0.1s both;
+}
+
+@keyframes stampPress {
+  0% { transform: rotate(-11deg) scale(1.9); opacity: 0; }
+  70% { opacity: 0.9; }
+  100% { transform: rotate(-11deg) scale(1); opacity: 0.85; }
+}
+
+input[type="file"] { display: none; }
